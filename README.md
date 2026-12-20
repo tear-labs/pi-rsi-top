@@ -354,4 +354,4 @@ an agent can choose what to remember.
 
 ## License
 
-MIT.
+MITNC-1.0 (MIT + No Claude License). See [LICENSE](LICENSE).

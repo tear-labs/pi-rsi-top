@@ -13,7 +13,7 @@
     "optimization",
     "coding-agent"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "engines": {
     "node": ">=22.6"
